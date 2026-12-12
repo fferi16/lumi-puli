@@ -50,3 +50,7 @@ A szkriptek Windows + Git Bash környezetre készültek, az útvonalakat a sajá
 ## Megjegyzés
 
 Hobbi projekt, a Metától és az Anthropictól független. A Meta XR SDK-t a Unity csomagkezelője tölti le, nincs a repóban.
+
+## Licenc
+
+[MIT](LICENSE)

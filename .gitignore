@@ -1,0 +1,32 @@
+# Unity
+unity/Library/
+unity/Temp/
+unity/Obj/
+unity/Logs/
+unity/Build/
+unity/UserSettings/
+unity/TestShots/
+unity/*.csproj
+unity/*.sln
+unity/*.slnx
+unity/*.log
+unity/*.out
+unity/results.xml
+unity/Assets/InitTestScene*
+# Blender kimenet (a build_lumi.py újra előállítja)
+blender/out*/
+blender/vazlat/
+blender/build_rocky_*.py
+*.blend1
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+# Saját adatok, felvételek
+server/szemuveg.json
+server/memoria*.json
+server/targyak.json
+videok/
+.claude/
+unity/.utmp/

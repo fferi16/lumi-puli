@@ -1,0 +1,8 @@
+{
+  "name": "Lumi.Tests",
+  "references": ["Lumi", "Oculus.VR", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll"],
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "autoReferenced": false
+}
